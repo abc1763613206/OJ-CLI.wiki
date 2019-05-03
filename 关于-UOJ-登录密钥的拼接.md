@@ -1,4 +1,6 @@
-** 亦适用于其他 UOJ 系 OJ ，如 DarkBZOJ **
+亦适用于其他 UOJ 系 OJ ，如 DarkBZOJ 
+
+------
 
 当前的 UOJ 密钥：`uoj233_wahaha!!!!`           
 当前的 DarkBZOJ 密钥：`a8Tk5f6iDq5HDpVK6monDICNUCpXOEvn`           
